@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleresourceloader",
+  "version": "${version}",
+  "name": "Simple Resource Loader (UNOFFICIAL)",
+  "description": "Simple global/modpack resource pack and data pack loader. No configuration, just few folders.",
+  "authors": [
+    "Patbox"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Simple-Resource-Loader-1.20.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Simple-Resource-Loader-1.20.1-Fabric-Port/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "environment": "*",
+  "icon": "assets/simpleresourceloader/icon.png",
+  "entrypoints": {
+    "main": [
+      "eu.pb4.simpleresourceloader.ModInit"
+    ]
+  },
+  "mixins": [
+    "simpleresourceloader.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
